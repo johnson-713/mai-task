@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MAI - Connect With Highly-Rated Professionals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header>
+      <!-- Top Band - Dark Blue -->
+      <div class="bg-[#003F6B] text-white">
+        <div
+          class="container mx-auto px-[100px] py-5 flex items-center justify-between"
+        >
+          <!-- Logo and Tagline -->
+          <div class="flex items-center space-x-3">
+            <img
+              src="assets/images/logos/mai_logo.png"
+              alt="MAI Logo"
+              class="h-[70px] w-auto"
+            />
+          </div>
+
+          <!-- Help Box with Icons -->
+          <div
+            class="hidden md:flex items-center bg-white rounded-lg px-4 py-2 text-gray-700 shadow-sm"
+          >
+            <span class="text-sm mr-4 font-medium"
+              >Need help? We're here for you</span
+            >
+            <div class="flex items-center space-x-2">
+              <button
+                class="help-icon-btn w-9 h-9 bg-[#003F6B40] rounded-full flex items-center justify-center cursor-pointer"
+              >
+                <img
+                  src="assets/icons/video_icon.svg"
+                  alt="Video"
+                  class="w-5 h-5 flex-shrink-0"
+                />
+                <span class="btn-text text-[12px] font-medium"
+                  >Book a Demo</span
+                >
+              </button>
+              <button
+                class="help-icon-btn w-9 h-9 bg-[#003F6B40] rounded-full flex items-center justify-center cursor-pointer"
+              >
+                <img
+                  src="assets/icons/phone_icon.svg"
+                  alt="Phone"
+                  class="w-5 h-5 flex-shrink-0"
+                />
+                <span class="btn-text text-[12px] font-medium">Contact Us</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sign In Button -->
+          <button
+            class="px-3 pr-[30px] py-2.5 bg-[#FFFFFF33] hover:bg-[#FFFFFF33] rounded-full flex items-center space-x-2 transition-colors shadow-sm"
+          >
+            <div class="bg-white/70 rounded-full p-2">
+              <img
+                src="assets/icons/user_icon.svg"
+                alt="User"
+                class="w-5 h-5"
+              />
+            </div>
+            <span class="text-white font-semibold">Sign In</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Band - Light Gray -->
+      <div class="bg-gray-100 border-b border-gray-200">
+        <nav
+          class="container mx-auto px-[100px] py-5 flex items-center justify-between"
+        >
+          <!-- Navigation Links -->
+          <div class="flex items-center space-x-6">
+            <a
+              href="#"
+              class="text-gray-700 font-semibold hover:text-blue-900 uppercase text-sm"
+              >HOME</a
+            >
+            <a
+              href="#"
+              class="text-gray-700 font-semibold hover:text-blue-900 uppercase text-sm"
+              >How it Works</a
+            >
+            <a
+              href="#"
+              class="text-gray-700 font-semibold hover:text-blue-900 uppercase text-sm"
+              >Project</a
+            >
+            <a
+              href="#"
+              class="text-gray-700 font-semibold hover:text-blue-900 uppercase text-sm"
+              >Blogs</a
+            >
+            <a
+              href="#"
+              class="text-gray-700 font-semibold hover:text-blue-900 uppercase text-sm"
+              >DIY Worktops</a
+            >
+          </div>
+
+          <!-- Action Items -->
+          <div class="flex items-center space-x-4">
+            <a
+              href="#"
+              class="text-gray-700 hover:text-blue-900 flex items-center space-x-2 text-sm font-semibold transition-colors"
+            >
+              <img
+                src="assets/icons/plus_icon.svg"
+                alt="Plus"
+                class="w-6 h-6"
+              />
+              <span>POST PROJECT</span>
+            </a>
+            <div class="h-5 w-px bg-gray-400"></div>
+            <a
+              href="#"
+              class="text-gray-700 hover:text-blue-900 flex items-center space-x-2 text-sm font-semibold transition-colors"
+            >
+              <img
+                src="assets/icons/send_icon.svg"
+                alt="Send"
+                class="w-6 h-6"
+              />
+              <span>SEND PROPOSALS</span>
+            </a>
+            <div class="h-5 w-px bg-gray-400"></div>
+            <a
+              href="#"
+              class="text-gray-700 hover:text-blue-900 flex items-center space-x-2 text-sm font-semibold transition-colors"
+            >
+              <img
+                src="assets/icons/bag_icon.svg"
+                alt="Briefcase"
+                class="w-6 h-6"
+              />
+              <span>APPLY INTERNSHIP</span>
+            </a>
+            <div class="h-5 w-px bg-gray-400"></div>
+            <a
+              href="#"
+              class="text-gray-700 hover:text-blue-900 ml-2 transition-colors relative"
+              title="Shopping Cart"
+            >
+              <img
+                src="assets/icons/cart_icon.svg"
+                alt="Cart"
+                class="w-6 h-6"
+              />
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-carousel relative">
+      <!-- Carousel Slides -->
+      <div
+        class="hero-slide active"
+        style="background-image: url('assets/images/banners/banner-1.png')"
+      ></div>
+      <div
+        class="hero-slide"
+        style="background-image: url('assets/images/banners/banner-2.png')"
+      ></div>
+      <div
+        class="hero-slide"
+        style="background-image: url('assets/images/banners/banner-3.png')"
+      ></div>
+      <div
+        class="hero-slide"
+        style="background-image: url('assets/images/banners/banner-4.png')"
+      ></div>
+
+      <!-- Overlay -->
+      <div class="hero-overlay"></div>
+
+      <!-- Content -->
+      <div class="container px-4 relative z-10 h-full flex items-center">
+        <div class="grid md:grid-cols-2 gap-8 items-center w-full">
+          <div class="pl-[100px] w-full">
+            <h1 class="text-4xl md:text-[45px] font-bold text-white mb-4">
+              Connect With Highly-Rated Professionals Near You.
+            </h1>
+            <p class="text-white text-[22px] mb-6">
+              Get matched with trusted traders at the right price in less time.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button
+                class="hero-btn-blue px-10 py-3 bg-[#003F6B] text-white rounded-lg font-semibold flex items-center space-x-2 transition-all duration-300"
+              >
+                <img
+                  src="assets/icons/video_icon.svg"
+                  alt="Video"
+                  class="w-5 h-5"
+                />
+                <span>Book a Demo</span>
+              </button>
+              <button
+                class="hero-btn-white px-10 py-3 bg-white hover:bg-gray-100 text-gray-700 rounded-lg font-semibold flex items-center space-x-2 transition-all duration-300"
+              >
+                <img
+                  src="assets/icons/phone_icon.svg"
+                  alt="Phone"
+                  class="w-5 h-5"
+                />
+                <span>Contact Us</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls (Next Preview & Dots) -->
+      <div class="carousel-controls">
+        <!-- Next Slide Preview -->
+        <div class="next-slide-preview" id="nextSlidePreview"></div>
+
+        <!-- Carousel Dots -->
+        <div class="carousel-dots">
+          <button
+            class="carousel-dot active"
+            data-slide="0"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            class="carousel-dot"
+            data-slide="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            class="carousel-dot"
+            data-slide="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+            class="carousel-dot"
+            data-slide="3"
+            aria-label="Slide 4"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- End to End Home Service Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-[100px]">
+        <div class="flex justify-between items-center mb-8">
+          <h2 class="text-4xl font-bold text-gray-800">
+            End to End Home Service
+          </h2>
+          <button
+            class="px-8 py-3 bg-[#003F6B] hover:bg-[#005092] text-white rounded-lg font-semibold transition-colors"
+          >
+            View All Services
+          </button>
+        </div>
+        <div class="flex flex-col gap-6">
+          <!-- Top Row - 5 Cards -->
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- Carpenter -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/carpenter.png"
+                alt="Carpenter"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Painting -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/painting.png"
+                alt="Painting"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Guttering -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/guttering.png"
+                alt="Guttering"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Locksmith -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/locksmith.png"
+                alt="Locksmith"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Door Fitting -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/door-fitting.png"
+                alt="Door Fitting"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Locksmith -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/locksmith.png"
+                alt="Locksmith"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Door Fitting -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/door-fitting.png"
+                alt="Door Fitting"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Carpenter -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/carpenter.png"
+                alt="Carpenter"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Painting -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/painting.png"
+                alt="Painting"
+                class="service-card-image"
+              />
+            </div>
+
+            <!-- Guttering -->
+            <div class="service-card h-64">
+              <img
+                src="assets/images/services/guttering.png"
+                alt="Guttering"
+                class="service-card-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Real Stats Section -->
+    <section class="pb-16 bg-white">
+      <div class="container mx-auto px-[100px]">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <!-- Left Section - Text -->
+          <div>
+            <h2 class="text-4xl font-bold text-gray-800 mb-6">
+              The Real Stats Behind UK Home Services
+            </h2>
+            <p class="text-gray-600 text-lg leading-relaxed">
+              Over 32% of homeowners say hiring a trustworthy professional is
+              harder than the actual renovation. Around 1 in 4 projects in the
+              UK either get delayed or dropped completely just because people
+              can’t find the right help. We built this platform to finally close
+              the gap between people who need home or commercial services and
+              the experts who can actually get the job done.
+            </p>
+          </div>
+
+          <!-- Right Section - Image Collage -->
+          <div
+            class="stats-image-collage relative flex flex-col items-center justify-center w-[420px] mx-auto"
+          >
+            <!-- back image -->
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+              alt="Construction"
+              class="stats-image stats-image-1 absolute rounded-[8px] w-[400px] h-[300px] object-cover left-0 top-[30px]"
+            />
+            <!-- middle image -->
+            <img
+              src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80"
+              alt="Luxury Car"
+              class="stats-image stats-image-2 absolute rounded-[8px] w-[400px] h-[300px] object-cover left-[70px] top-[80px] shadow-[0_14px_30px_rgba(0,0,0,0.25)]"
+            />
+            <!-- front image -->
+            <img
+              src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+              alt="Modern House"
+              class="stats-image stats-image-3 absolute rounded-[8px] w-[400px] h-[300px] object-cover left-[140px] top-[120px] shadow-[0_18px_40px_rgba(0,0,0,0.3)]"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAI Leading Innovation Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-4xl font-bold text-gray-800 mb-6">
+          MAI Leading Innovation in Construction & Property Improvement
+        </h2>
+        <div class="max-w-4xl mx-auto">
+          <p class="text-gray-600 text-lg leading-relaxed">
+            MAI stands at the forefront of innovation in construction and
+            property improvement, hosting a wide range of Projects—from painting
+            and furnishing to bathroom upscaling, kitchen remodelling, stone
+            worktop installations, and more.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Trader Section -->
+    <section class="pb-20 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="mai-row">
+          <!-- radios (state) -->
+          <input
+            type="radio"
+            name="role"
+            id="role-trader"
+            class="role-input"
+            checked
+          />
+          <input type="radio" name="role" id="role-owner" class="role-input" />
+          <input type="radio" name="role" id="role-intern" class="role-input" />
+
+          <!-- Trader -->
+          <label for="role-trader" class="role-col role-trader">
+            <div class="role-person role-person-tab">
+              <img src="assets/images/roles/Trader.png" alt="Trader" />
+            </div>
+            <div class="role-inner">
+              <div class="role-main">
+                <h3 class="role-title">Trader</h3>
+                <div class="role-content">
+                  <p>
+                    Register now to find trusted home services and verified
+                    traders for free online. With MAI, you get full project
+                    transparency from start to finish. Use advanced filters to
+                    make faster, smarter decisions.
+                  </p>
+                </div>
+                <div class="role-actions">
+                  <button class="btn-primary">View All Trader</button>
+                  <button class="btn-secondary">How Its Works</button>
+                </div>
+              </div>
+              <div class="role-person role-person-active">
+                <img src="assets/images/roles/Trader.png" alt="Trader" />
+              </div>
+            </div>
+            <div
+              class="role-label-vertical role-label-vertical-trader rotate-[-90deg]"
+            >
+              Trader
+            </div>
+          </label>
+
+          <!-- Project Owner -->
+          <label for="role-owner" class="role-col role-owner">
+            <div class="role-person role-person-tab">
+              <img
+                src="assets/images/roles/Project Owner.png"
+                alt="Project Owner"
+              />
+            </div>
+            <div class="role-inner">
+              <div class="role-main">
+                <h3 class="role-title">Project Owner</h3>
+                <div class="role-content">
+                  <p>
+                    Register now to find trusted home services and verified
+                    traders for free online. With MAI, you get full project
+                    transparency from start to finish. Use advanced filters to
+                    make faster, smarter decisions.
+                  </p>
+                </div>
+                <div class="role-actions">
+                  <button class="btn-primary">View All Project Owners</button>
+                  <button class="btn-secondary">How Its Works</button>
+                </div>
+              </div>
+              <div class="role-person role-person-active">
+                <img
+                  src="assets/images/roles/Project Owner.png"
+                  alt="Project Owner"
+                />
+              </div>
+            </div>
+            <div
+              class="role-label-vertical role-label-vertical-project-owner rotate-[-90deg]"
+            >
+              Project Owner
+            </div>
+          </label>
+
+          <!-- Intern -->
+          <label for="role-intern" class="role-col role-intern">
+            <div class="role-person role-person-tab">
+              <img src="assets/images/roles/Intern.png" alt="Intern" />
+            </div>
+            <div class="role-inner">
+              <div class="role-main">
+                <h3 class="role-title">Intern</h3>
+                <div class="role-content">
+                  <p>
+                    Register now to find trusted home services and verified
+                    traders for free online. With MAI, you get full project
+                    transparency from start to finish. Use advanced filters to
+                    make faster, smarter decisions.
+                  </p>
+                </div>
+                <div class="role-actions">
+                  <button class="btn-primary">View All Intern</button>
+                  <button class="btn-secondary">How Its Works</button>
+                </div>
+              </div>
+              <div class="role-person role-person-active">
+                <img src="assets/images/roles/Intern.png" alt="Intern" />
+              </div>
+            </div>
+            <div
+              class="role-label-vertical role-label-vertical-intern rotate-[90deg]"
+            >
+              Intern
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Traders - Why Traders Choose MAI Section -->
+    <section class="py-16 bg-[#F5F6F8]">
+      <div class="container px-4">
+        <!-- Heading + copy -->
+        <div class="mb-10 text-center max-w-4xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-[#30343B] mb-3">
+            Traders - Why Traders Choose MAI
+            <button
+              class="inline-flex items-center justify-center ml-2 w-5 h-5 rounded-full border border-[#B8C0CC] text-xs text-[#6B7280] bg-white align-middle"
+              aria-label="More info"
+            >
+              ?
+            </button>
+          </h2>
+          <p class="text-[#6B7280] text-[15px] leading-relaxed">
+            MAI upholds high standards by thoroughly vetting all Traders,
+            ensuring only top professionals are featured. Traders enjoy
+            consistent inquiries, effective communication, and tools to enhance
+            credibility and showcase their work. With MAI, they expand client
+            base and manage Projects efficiently.
+          </p>
+        </div>
+
+        <!-- Carousel frame -->
+        <div class="relative flex flex-col items-center gap-6">
+          <!-- Cards row -->
+          <div
+            class="flex flex-col md:flex-row gap-4 md:gap-5 items-stretch w-full max-w-5xl"
+          >
+            <!-- Card -->
+            <div
+              class="flex-1 card-pos-0 max-w-[190px] relative bg-white rounded-[20px] overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.18)]"
+            >
+              <div
+                class="min-h-[260px] h-full bg-cover bg-center"
+                style="
+                  background-image: url('assets/images/traders/trader-1.png');
+                "
+              ></div>
+              <div
+                class="px-4 pb-4 pt-10 absolute bottom-0 left-0 right-0 text-center"
+              >
+                <h4 class="mt-2 text-[15px] font-semibold text-white">
+                  Robert Fox
+                </h4>
+                <p class="text-[12px] text-[#E5E7EB]">Birmingham</p>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="flex-1 card-pos-1 relative max-w-[190px] bg-white rounded-[20px] overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.18)]"
+            >
+              <div
+                class="h-full bg-cover bg-center"
+                style="
+                  background-image: url('assets/images/traders/trader-2.png');
+                "
+              ></div>
+              <div
+                class="px-4 pb-4 pt-10 absolute bottom-0 left-0 right-0 text-center"
+              >
+                <h4 class="mt-2 text-[15px] font-semibold text-white">
+                  Marvin McKinney
+                </h4>
+                <p class="text-[12px] text-[#E5E7EB]">Greater London</p>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="flex-1 card-pos-2 relative max-w-[190px] bg-white rounded-[20px] overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.18)]"
+            >
+              <div
+                class="h-full bg-cover bg-center"
+                style="
+                  background-image: url('assets/images/traders/trader-3.png');
+                "
+              ></div>
+              <div
+                class="px-4 pb-4 pt-10 absolute bottom-0 left-0 right-0 text-center"
+              >
+                <h4 class="mt-2 text-[15px] font-semibold text-white">
+                  Guy Hawkins
+                </h4>
+                <p class="text-[12px] text-[#E5E7EB]">Birmingham</p>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+              class="flex-1 card-pos-3 relative max-w-[190px] bg-white rounded-[20px] overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.18)]"
+            >
+              <div
+                class="h-full bg-cover bg-center"
+                style="
+                  background-image: url('assets/images/traders/trader-1.png');
+                "
+              ></div>
+              <div
+                class="px-4 pb-4 pt-10 absolute bottom-0 left-0 right-0 text-center"
+              >
+                <h4 class="mt-2 text-[15px] font-semibold text-white">
+                  Jane Cooper
+                </h4>
+                <p class="text-[12px] text-[#E5E7EB]">Birmingham</p>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+              class="flex-1 card-pos-4 relative max-w-[190px] bg-white rounded-[20px] overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.18)]"
+            >
+              <div
+                class="h-full bg-cover bg-center"
+                style="
+                  background-image: url('assets/images/traders/trader-1.png');
+                "
+              ></div>
+              <div
+                class="px-4 pb-4 pt-10 absolute bottom-0 left-0 right-0 text-center"
+              >
+                <h4 class="mt-2 text-[15px] font-semibold text-white">
+                  Ronald Richards
+                </h4>
+                <p class="text-[12px] text-[#E5E7EB]">Birmingham</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nav dots (center under middle card) -->
+          <div class="flex items-center gap-3">
+            <button
+              class="w-8 h-8 rounded-full border border-[#D1D5DB] bg-white flex items-center justify-center text-[#4B5563] shadow-sm"
+            >
+              <i class="fas fa-chevron-left text-xs"></i>
+            </button>
+            <button
+              class="w-8 h-8 rounded-full border border-[#D1D5DB] bg-white flex items-center justify-center text-[#4B5563] shadow-sm"
+            >
+              <i class="fas fa-chevron-right text-xs"></i>
+            </button>
+          </div>
+
+          <!-- CTA -->
+          <button
+            class="mt-2 px-10 py-3 bg-[#003F6B] hover:bg-[#005092] text-white rounded-lg font-semibold shadow-sm"
+          >
+            View All Trader
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest BLOG Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="rounded-lg p-8 md:p-12">
+          <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-8"
+          >
+            <div class="flex-1">
+              <h2 class="text-4xl font-bold text-gray-800 mb-4">Latest BLOG</h2>
+              <p class="text-gray-600 text-base leading-relaxed max-w-2xl">
+                Explore MAI's expert blogs for valuable insights, practical
+                tips, and the latest industry updates. Our articles cover a
+                range of topics to help you stay informed and make informed
+                decisions. Dive into expert advice and stay ahead in the
+                industry with our engaging and informative content.
+              </p>
+            </div>
+            <button
+              class="px-8 py-3 bg-[#003F6B] hover:bg-[#005092] text-white rounded-lg font-semibold transition-colors whitespace-nowrap flex-shrink-0"
+            >
+              View All Blogs
+            </button>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+            <div class="max-w-[530px] flex flex-col gap-4">
+              <div
+                class="blog-card bg-cover bg-center h-[460px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-1.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Viola Marble bathroom ledge</div>
+                  <div class="blog-card-price">£ 50 - £ 200</div>
+                  <div class="blog-card-location">
+                    Greater Manchester - England
+                  </div>
+                </div>
+              </div>
+              <div
+                class="blog-card bg-cover bg-center h-[236px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-2.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Modern Kitchen Remodel</div>
+                  <div class="blog-card-price">£ 500 - £ 1,500</div>
+                  <div class="blog-card-location">London - England</div>
+                </div>
+              </div>
+            </div>
+            <div class="max-w-[530px] flex flex-col gap-4">
+              <div
+                class="blog-card bg-cover bg-center h-[268px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-3.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Luxury Living Room Design</div>
+                  <div class="blog-card-price">£ 300 - £ 800</div>
+                  <div class="blog-card-location">Birmingham - England</div>
+                </div>
+              </div>
+              <div
+                class="blog-card bg-cover bg-center h-[430px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-4.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Elegant Dining Space</div>
+                  <div class="blog-card-price">£ 200 - £ 600</div>
+                  <div class="blog-card-location">Manchester - England</div>
+                </div>
+              </div>
+            </div>
+            <div class="max-w-[530px] flex flex-col gap-4">
+              <div
+                class="blog-card bg-cover bg-center h-[430px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-5.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Cozy Home Interior</div>
+                  <div class="blog-card-price">£ 400 - £ 1,200</div>
+                  <div class="blog-card-location">Leeds - England</div>
+                </div>
+              </div>
+              <div
+                class="blog-card bg-cover bg-center h-[260px] rounded-[26px] cursor-pointer relative"
+                style="background-image: url('assets/images/blog/blog-6.png')"
+              >
+                <div class="blog-card-overlay">
+                  <div class="blog-card-title">Indoor Garden Design</div>
+                  <div class="blog-card-price">£ 150 - £ 400</div>
+                  <div class="blog-card-location">Liverpool - England</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-0 px-[100px] bg-[#F5F5F5] rounded-t-3xl">
+      <div class="">
+        <div class="container py-8">
+          <!-- Top Section -->
+          <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-6 pb-6 border-b border-gray-300"
+          >
+            <!-- Logo -->
+            <div class="flex items-center space-x-3">
+              <img
+                src="assets/images/logos/MAI Bold White.png"
+                alt="MAI Logo"
+                class="h-[70px] w-auto"
+              />
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="flex flex-wrap gap-10 items-center">
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >About Us</a
+              >
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >Contact Us</a
+              >
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >Careers</a
+              >
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >FAQ</a
+              >
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >CSR</a
+              >
+              <a
+                href="#"
+                class="text-gray-700 hover:text-gray-900 text-sm font-medium"
+                >Terms & Conditions</a
+              >
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="flex gap-3">
+              <img
+                src="assets/icons/instagram.svg"
+                alt="Instagram"
+                class="w-6 h-6 flex-shrink-0"
+              />
+              <img
+                src="assets/icons/facebook.svg"
+                alt="Facebook"
+                class="w-6 h-6 flex-shrink-0"
+              />
+              <img
+                src="assets/icons/twitter.svg"
+                alt="Twitter"
+                class="w-6 h-6 flex-shrink-0"
+              />
+            </div>
+          </div>
+
+          <!-- Bottom Section -->
+          <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pt-4"
+          >
+            <!-- Address -->
+            <div class="flex items-center gap-2 text-gray-600 text-sm">
+              <i class="fas fa-map-marker-alt"></i>
+              <span
+                >MAI Corporation Ltd, 1 De La Warr Way Cambourne, Cambridge,
+                CB23 6DX</span
+              >
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-gray-600 text-sm">
+              © Copyright Myproject.Ai All Rights Reserved
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
